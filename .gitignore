@@ -8,3 +8,6 @@ dangcai.txt
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Built single-file installer (published in GitHub Releases)
+CaiDat_ChuanHoaVB_TLuan.exe

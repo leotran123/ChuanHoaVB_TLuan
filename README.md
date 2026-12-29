@@ -32,6 +32,12 @@ Bộ Add-in hỗ trợ chuẩn hóa thể thức văn bản hành chính theo **
 
 ## Cài đặt nhanh
 
+### Cách 1: Dùng duy nhất 1 tệp cài đặt `.exe` (Khuyên dùng)
+1. Tải tệp `CaiDat_ChuanHoaVB_TLuan.exe` tại [trang phát hành mới nhất](https://github.com/leotran123/ChuanHoaVB_TLuan/releases/latest).
+2. Lưu và đóng toàn bộ Microsoft Word và Excel.
+3. Nhấp đúp `CaiDat_ChuanHoaVB_TLuan.exe` → bấm **Cài đặt ngay**.
+
+### Cách 2: Dùng bộ cài giải nén `.zip`
 1. Lưu và đóng toàn bộ cửa sổ Microsoft Word và Excel.
 2. Nhấp đúp `CaiDat.bat` và chờ thông báo `Cai dat xong`.
 3. Mở lại Word (tab **THỂ THỨC VĂN BẢN**) hoặc Excel (tab **CHUẨN HÓA IN**) để sử dụng.
