@@ -20,12 +20,17 @@ Bước 3: Nhấp đúp CaiDat.bat. Thấy "Cai dat xong" là được.
 * Không nhấp đúp mở trực tiếp tệp .dotm / .xlam.
 * Add-in không cần mã kích hoạt, không gửi thông tin máy hay đơn vị đi đâu.
 
-3. CẬP NHẬT & BẢO MẬT
+3. CẬP NHẬT
 --------------------------------------------------------------------------------
-- Add-in hoạt động hoàn toàn ngoại tuyến (không dùng mạng): không tự kiểm tra,
-  không tự tải, không gửi thông tin máy hay văn bản cơ quan đi đâu.
-- Khi có bộ cài mới (ChuanHoaVB_TLuan.zip): làm lại 3 bước ở mục 2. Thông tin
-  đơn vị và tùy chọn thể thức đã thiết lập trên máy được giữ nguyên.
+- Bấm [Cập nhật]: cửa sổ hiện ra ghi số bản đang dùng và các bước cập nhật. Bấm
+  [Mở trang tải], trình duyệt mở trang phát hành:
+  https://github.com/leotran123/ChuanHoaVB_TLuan/releases/latest
+- Trên trang có bản lớn hơn bản đang dùng: tải tệp ChuanHoaVB_TLuan.zip (mục
+  Assets) rồi làm lại 3 bước ở mục 2. Thông tin đơn vị và tùy chọn thể thức được
+  giữ nguyên.
+- Bấm [Các phiên bản] để mở trang ghi nội dung cập nhật của từng bản.
+- Add-in không dùng mạng: không tự kiểm tra, không tự tải, không tự cài bản mới,
+  không gửi thông tin máy hay văn bản cơ quan đi đâu.
 
 4. MICROSOFT WORD (tab THỂ THỨC VĂN BẢN; các nút hay dùng có cả ở tab Home)
 --------------------------------------------------------------------------------

@@ -1,5 +1,5 @@
 Attribute VB_Name = "frmCaiDat"
-Attribute VB_Base = "0{DDB72DE1-0638-49FA-8014-50F0DD9788D1}{DD231136-A820-47FF-B448-8B7801A2CFCE}"
+Attribute VB_Base = "0{02AFF7FC-1C13-4441-9610-227EBADEDF12}{CDE6EE78-5D1E-4AC8-95BD-4DAF6C0DD779}"
 Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True

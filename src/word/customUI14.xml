@@ -55,6 +55,8 @@
           <button id="btnDonVi_Home" label="Cài đặt" imageMso="AddressBook"
                   screentip="Cài đặt" supertip="Thêm, sửa đơn vị ban hành và tùy chọn thể thức."
                   onAction="RibbonCaiDat" />
+          <button id="btnCapNhat_Home" label="Cập nhật" imageMso="Refresh"
+                  screentip="Cập nhật bản mới" onAction="RibbonCapNhat" />
         </group>
       </tab>
 
@@ -114,12 +116,21 @@
                   onAction="RibbonCaiDat" />
         </group>
         <group id="grpTTVB_ThongTin" label="Thông tin">
+          <button id="btnCapNhat" label="Cập&#160;nhật" size="large" imageMso="Refresh"
+                  screentip="Cập nhật bản mới"
+                  supertip="Xem các bước cập nhật và mở trang tải bản mới trên GitHub. Thông tin đơn vị và tùy chọn được giữ nguyên."
+                  onAction="RibbonCapNhat" />
+          <separator id="sepTacGia" />
           <box id="boxTacGia" boxStyle="vertical">
             <labelControl id="lblTacGia1" label="T'Luan 0903533468" />
             <labelControl id="lblTacGia2" label="Phòng Kinh tế - UBND xã Ia Ly" />
             <labelControl id="lblPhienBan" getLabel="RibbonVersion_GetLabel" />
           </box>
           <separator id="sepUngHo" />
+          <button id="btnPhienBan" label="Các phiên bản" size="large" image="icoPhienBan"
+                  screentip="Các phiên bản"
+                  supertip="Mở trang phát hành trên GitHub bằng trình duyệt: các bản đã phát hành và nội dung của từng bản."
+                  onAction="RibbonPhienBan" />
           <button id="btnGopY" label="Góp&#160;ý" size="large" image="icoGopY"
                   screentip="Góp ý, báo lỗi"
                   supertip="Gõ góp ý hoặc báo lỗi, gửi qua Zalo T'Luan 0903533468 (nội dung được sao chép sẵn, chỉ cần dán và gửi). Không gửi kèm văn bản đang mở."

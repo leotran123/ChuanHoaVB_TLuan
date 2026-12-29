@@ -20,7 +20,7 @@ Bộ Add-in hỗ trợ chuẩn hóa thể thức văn bản hành chính theo **
 ## Các điểm đã cá nhân hóa cho xã Ia Ly
 
 - **Thông tin hiển thị & liên hệ:** `T'Luan 0903533468 - Phòng Kinh tế, UBND xã Ia Ly`; nút **Góp ý** kết nối trực tiếp Zalo `0903533468`.
-- **Hoạt động hoàn toàn ngoại tuyến:** Không kết nối mạng, không gửi thông tin máy hay văn bản cơ quan ra ngoài.
+- **Cập nhật chủ động qua GitHub Releases:** Nút **Cập nhật** mở trực tiếp [trang phát hành mới nhất](https://github.com/leotran123/ChuanHoaVB_TLuan/releases/latest) để tải `ChuanHoaVB_TLuan.zip` (Add-in vẫn hoạt động hoàn toàn ngoại tuyến, không tự gửi dữ liệu ra ngoài).
 - **Nạp sẵn danh sách đơn vị chuẩn xã Ia Ly** (mặc định Khối **Chính quyền**, địa danh **`Ia Ly`**):
   - *Chính quyền:* UBND xã Ia Ly, Phòng Kinh tế (Trưởng phòng: Nguyễn Tiến Hoàn), Văn phòng HĐND - UBND, Phòng Văn hóa - Xã hội, Trung tâm Phục vụ Hành chính công.
   - *MTTQ:* Ủy ban MTTQ Việt Nam xã Ia Ly.

@@ -1,5 +1,5 @@
 Attribute VB_Name = "frmKiemTra"
-Attribute VB_Base = "0{7C12F534-1028-4855-9851-AB0371D175EC}{135B6857-2C70-4B4F-AA25-336DD7FE8BEA}"
+Attribute VB_Base = "0{1A72A2C1-AFFB-4C9F-8B8F-06460E2B4B35}{D790147C-3BBC-436B-AA29-CF42797B85AF}"
 Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True

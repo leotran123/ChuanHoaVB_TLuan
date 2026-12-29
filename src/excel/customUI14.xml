@@ -16,6 +16,8 @@
                   screentip="Hoàn tác lần chuẩn hóa gần nhất"
                   supertip="Trả trang tính về như trước lần chuẩn hóa trang in gần nhất (hoặc bấm Ctrl+Z ngay sau khi chuẩn hóa)."
                   onAction="RibbonHoanTacIn" />
+          <button id="btnCapNhatIn_Home" label="Cập nhật" imageMso="Refresh"
+                  screentip="Cập nhật bản mới" onAction="RibbonCapNhat" />
         </group>
       </tab>
       <tab id="tabChuanHoaIn" label="CHUẨN HÓA IN">
@@ -32,6 +34,8 @@
                   screentip="Hoàn tác lần chuẩn hóa gần nhất"
                   supertip="Trả (các) trang tính về như trước lần chuẩn hóa trang in gần nhất."
                   onAction="RibbonHoanTacIn" />
+          <button id="btnCapNhatIn" label="Cập nhật" imageMso="Refresh"
+                  screentip="Cập nhật bản mới" onAction="RibbonCapNhat" />
         </group>
         <group id="grpInfoIn" label="Thông tin">
           <box id="boxTacGiaIn" boxStyle="vertical">
@@ -39,6 +43,10 @@
             <labelControl id="lblTacGiaIn2" label="Phòng Kinh tế - UBND xã Ia Ly" />
           </box>
           <separator id="sepUngHoIn" />
+          <button id="btnPhienBanIn" label="Các phiên bản" size="large" image="icoPhienBan"
+                  screentip="Các phiên bản"
+                  supertip="Mở trang phát hành trên GitHub bằng trình duyệt: các bản đã phát hành và nội dung của từng bản."
+                  onAction="RibbonPhienBan" />
           <button id="btnGopYIn" label="Góp&#160;ý" size="large" image="icoGopY"
                   screentip="Góp ý, báo lỗi"
                   supertip="Gõ góp ý hoặc báo lỗi, gửi qua Zalo T'Luan 0903533468 (nội dung được sao chép sẵn, chỉ cần dán và gửi). Không gửi kèm bảng tính đang mở."

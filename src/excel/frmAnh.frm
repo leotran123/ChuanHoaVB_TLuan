@@ -1,5 +1,5 @@
 Attribute VB_Name = "frmAnh"
-Attribute VB_Base = "0{2D65CBC2-EDDE-41D1-A50C-F52BE7309540}{6849F8FB-A846-40FF-8F79-5CB831CDFD3F}"
+Attribute VB_Base = "0{743B2CB5-01CA-436E-AB76-F786E86ED224}{A0150300-14B3-4ED7-99C4-C7B550705C1C}"
 Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True

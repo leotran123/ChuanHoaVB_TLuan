@@ -1,5 +1,5 @@
 Attribute VB_Name = "frmThongTin"
-Attribute VB_Base = "0{D797D05D-DDAD-4F96-A99D-1E27698AC25D}{1967711A-C8DA-46BB-A372-13ABC177DB3E}"
+Attribute VB_Base = "0{F271D451-B31A-4FEB-9FAA-2A61B25DA758}{7F593255-4598-45AE-921B-A4BB6F5F3CA1}"
 Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = True
