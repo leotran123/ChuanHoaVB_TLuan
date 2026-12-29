@@ -1,0 +1,137 @@
+﻿================================================================================
+        HƯỚNG DẪN CÀI ĐẶT VÀ SỬ DỤNG ADD-IN THỂ THỨC VĂN BẢN (Word, Excel)
+   Khối Đảng (HD 05-HD/VPTW) · Chính quyền, Công an, Quân đội, MTTQ (NĐ 30/2020/NĐ-CP)
+                  T'Luan 0903533468 - Phòng Kinh tế, UBND xã Ia Ly
+================================================================================
+
+1. BỘ CÀI GỒM
+--------------------------------------------------------------------------------
+- TheThucVanBan.dotm        : Add-in Word (tab THỂ THỨC VĂN BẢN).
+- TheThucVanBan_Excel.xlam  : Add-in Excel (tab CHUẨN HÓA IN).
+- CaiDat.bat / GoCaiDat.bat : Cài đặt / gỡ cài đặt.
+
+2. CÀI ĐẶT (LÀM 1 LẦN)
+--------------------------------------------------------------------------------
+Bước 1: Chuột phải tệp .zip > Properties > tích "Unblock" (Bỏ chặn) > OK,
+        rồi chuột phải > Extract All (Giải nén).
+Bước 2: Lưu và đóng hết Word, Excel.
+Bước 3: Nhấp đúp CaiDat.bat. Thấy "Cai dat xong" là được.
+        (Còn mở Word, Excel thì cửa sổ cài đặt chờ; đóng hết là tự cài tiếp.)
+* Không nhấp đúp mở trực tiếp tệp .dotm / .xlam.
+* Add-in không cần mã kích hoạt, không gửi thông tin máy hay đơn vị đi đâu.
+
+3. CẬP NHẬT & BẢO MẬT
+--------------------------------------------------------------------------------
+- Add-in hoạt động hoàn toàn ngoại tuyến (không dùng mạng): không tự kiểm tra,
+  không tự tải, không gửi thông tin máy hay văn bản cơ quan đi đâu.
+- Khi có bộ cài mới (ChuanHoaVB_TLuan.zip): làm lại 3 bước ở mục 2. Thông tin
+  đơn vị và tùy chọn thể thức đã thiết lập trên máy được giữ nguyên.
+
+4. MICROSOFT WORD (tab THỂ THỨC VĂN BẢN; các nút hay dùng có cả ở tab Home)
+--------------------------------------------------------------------------------
+a) Ô [Khối]: để "Tự động nhận diện" (khuyên dùng).
+   - Có "ĐẢNG CỘNG SẢN VIỆT NAM" -> khối Đảng.
+   - Có Quốc hiệu -> Chính quyền / Công an / Quân đội / MTTQ theo tên cơ quan.
+   - Văn bản của cấp ủy trong Công an, Quân đội là khối Đảng.
+   - Thể thức Đảng và Nhà nước không bao giờ áp lẫn: ô [Khối] chọn khác thì add-in
+     vẫn theo khối của văn bản.
+b) [Chuẩn hóa thể thức]: mở văn bản rồi bấm. Add-in sửa khổ A4, lề, phông chữ,
+   tiêu đề / Quốc hiệu - Tiêu ngữ, số ký hiệu, ngày tháng, tên loại, trích yếu,
+   Kính gửi, nội dung, chữ ký, Nơi nhận, số trang; sau đó hiện báo cáo các điểm
+   cần kiểm tra trước khi trình ký. Bấm Ctrl+Z một lần để hoàn tác toàn bộ.
+   Phần đầu và phần chữ ký nên đặt trong bảng không viền (như mẫu của add-in).
+   Số trang: chữ số Ả-rập, giữa đầu trang, cách mép trên 10 mm, trang đầu không
+   hiện số. Mỗi PHỤ LỤC (dòng bắt đầu bằng "PHỤ LỤC" sau phần Nơi nhận) được
+   tách sang trang mới và đánh số riêng từ 1. Số trang cũ ở chân trang được bỏ.
+   Văn bản chép từ web, PDF, Zalo... được dọn: bỏ ngắt dòng Shift+Enter giữa câu
+   (làm chữ giãn rộng), nối các dòng bị tách thành đoạn riêng, bỏ dòng trống chen
+   giữa các đoạn, bỏ khoảng trắng thừa, dấu cách trước dấu câu. Chỉ dọn phần nội
+   dung; phần đầu, tên loại, trích yếu, chữ ký, mục lục giữ nguyên.
+   Đường kẻ vẽ tay (Insert > Shapes) nằm rời với chữ nên dễ lệch, đè lên chữ:
+   - Dưới "Nơi nhận": thay bằng gạch chân thật (khối Nhà nước: bỏ hẳn).
+   - Dưới trích yếu: thay bằng "-----" (khối Đảng) hoặc đường kẻ gắn liền dòng
+     chữ (khối Nhà nước).
+   - Chỗ khác: giữ lại, vẫn cách dòng chữ phía trên như cũ.
+   Ô vuông đánh dấu, sơ đồ, khung chữ, con dấu vẽ bằng Shapes được giữ đúng chỗ
+   cạnh chữ; khoảng chừa để ký giữa chức vụ và họ tên giữ như bản gốc. Phần đầu
+   hoặc phần chữ ký gõ ngoài bảng mà có hình nằm xen giữa thì add-in để nguyên và
+   nhắc trong báo cáo (sửa tay phần đó).
+c) [Chỉ kiểm tra]: so văn bản đang mở với quy định và liệt kê ở khung bên phải,
+   KHÔNG sửa gì trong văn bản. Dùng khi rà văn bản nơi khác gửi đến.
+   - "Sai quy định": khác quy định trong HD 05-HD/VPTW hoặc NĐ 30/2020/NĐ-CP.
+   - "Nên xem lại": quy định không nêu rõ, người soạn tự quyết.
+   - Bấm từng dòng để xem đúng chỗ trong văn bản và câu quy định tương ứng.
+   - [Chép kết quả] để dán vào Zalo, email; [Chuẩn hóa văn bản này] nếu muốn sửa.
+   - Văn bản đang khóa sửa vẫn kiểm tra được.
+d) [Tạo mục lục]: đặt con trỏ vào chỗ muốn chèn (dòng trống) rồi bấm. Add-in tự
+   nhận các đề mục Phần, Chương, Mục, I., Điều 1., 1. (in đậm), PHỤ LỤC và lập
+   mục lục có số trang, không đổi chữ hay định dạng nội dung. Sửa văn bản xong
+   bấm lại nút để cập nhật đề mục và số trang.
+e) [Soát chính tả]: liệt kê các từ nghi viết sai ở khung bên phải. Bấm từng dòng
+   để xem trong văn bản; tích chọn rồi bấm [Sửa các mục đã chọn], hoặc [Bỏ qua].
+   Add-in không tự sửa khi chưa bấm; nút Chuẩn hóa thể thức không soát chính tả.
+f) [Tạo văn bản mẫu]: thông tin lấy từ đơn vị đang chọn ở ô [Đơn vị].
+   - Khối Đảng (18 mẫu): Nghị quyết, Quyết định, Kế hoạch, Báo cáo, Thông báo,
+     Tờ trình, Công văn, Giấy mời, Biên bản, Quy định, Quy chế, Chỉ thị, Kết luận,
+     Hướng dẫn, Chương trình, Thông tri, Đề án, Giấy giới thiệu.
+   - Khối Nhà nước (20 mẫu): thêm Quyết định ban hành / phê duyệt văn bản, Quy định
+     và Quy chế kèm theo quyết định, Hướng dẫn, Chương trình, Quyết định ủy quyền,
+     Giấy giới thiệu, Công điện, Phiếu chuyển, Nghị quyết (cá biệt), Chỉ thị,
+     Giấy nghỉ phép.
+   - Khối MTTQ (12 mẫu): Kế hoạch, Báo cáo, Thông báo, Công văn, Giấy mời, Tờ trình,
+     Quyết định, Chương trình phối hợp, Hướng dẫn, Nghị quyết hội nghị, Biên bản,
+     Giấy giới thiệu.
+   Chỗ cần điền tô vàng trong dấu [ ... ]; số và ngày tháng để trống cho văn thư.
+g) [Cài đặt] > Đơn vị ban hành: mỗi khối có tối đa 9 đơn vị, mỗi đơn vị có thông tin
+   và tùy chọn thể thức riêng. Đã nạp sẵn danh sách đơn vị chuẩn xã Ia Ly (Khối
+   Chính quyền: UBND xã Ia Ly, Phòng Kinh tế, Văn phòng HĐND - UBND, Phòng Văn hóa
+   - Xã hội, TT Phục vụ Hành chính công; Khối Đảng, MTTQ, Công an, Ban CHQS xã).
+   - Chọn nhanh đơn vị đứng tên văn bản ở ô [Đơn vị]. Muốn sửa thông tin: chọn dòng,
+     bấm [Sửa], điền rồi bấm [Lưu]. [+ Thêm đơn vị], [Xóa] để thêm, bớt.
+   - Hoặc mở 1 văn bản đúng thể thức của đơn vị, bấm [Sửa] rồi [Lấy từ văn bản
+     đang mở].
+   - Văn phòng, các ban của Đảng ủy: Cơ quan cấp trên ghi "ĐẢNG ỦY XÃ ...", Cơ quan
+     ban hành ghi "VĂN PHÒNG" / "BAN XÂY DỰNG ĐẢNG"...
+   - Tên dài muốn xuống dòng thì gõ dấu |  (VD: ỦY BAN NHÂN DÂN | XÃ ...).
+   - Khối Đảng: Cấp trên của Đảng ủy xã ghi đảng bộ cấp trên (VD: ĐẢNG BỘ TỈNH ...).
+   - Để trống Thẩm quyền nếu người ký ký trực tiếp. Ký thay: Thẩm quyền
+     "KT. CHỦ TỊCH", Chức vụ "PHÓ CHỦ TỊCH".
+h) [Cài đặt] > Tùy chọn thể thức (của đơn vị đang chọn): cỡ chữ nội dung, tên loại,
+   trích yếu, Quốc hiệu, tên cơ quan; lề trang; lùi đầu dòng; giãn dòng; giãn đoạn.
+   Chỉ chọn được trong khoảng quy định cho phép; "Mặc định" là thông số chuẩn của
+   khối; [Về mặc định] bỏ hết tùy chọn.
+   - "Gom chữ lẻ cuối đoạn" (bật sẵn): đoạn có dòng cuối chỉ 1 chữ thì co nhẹ khoảng
+     cách chữ (tối đa 0,5 pt) để kéo chữ lên.
+   - "Tên cơ quan dài" (khi tên bị rớt dòng): Hạ cỡ chữ (khuyên dùng) nới cột tên cơ
+     quan; khối Nhà nước hạ Quốc hiệu 12, Tiêu ngữ và ngày tháng 13, tên cơ quan 12;
+     khối Đảng giữ cỡ 14, chỉ nới cột. Lấn lề trái: giữ cỡ chữ, bảng tiêu đề lấn
+     sang lề trái tối đa 15 mm. Vẫn quá dài thì tên được tự tách 2 dòng.
+i) [Cài đặt] > Cấu hình: ẩn, hiện nhóm nút ở tab Home; xuất, nhập danh sách đơn vị
+   và tùy chọn để chép sang máy khác; đổi chữ TCVN3 (.VnTime) sang Unicode; kiểu đặt
+   dấu thanh (hòa / hoà).
+
+5. MICROSOFT EXCEL
+--------------------------------------------------------------------------------
+Mở bảng tính cần in, bấm [Chuẩn hóa trang in] (sheet đang mở) hoặc [Mọi sheet]
+(mọi sheet đang hiện trong tệp). Add-in tự:
+- Bật xuống dòng, giãn hàng để không che mất chữ (kể cả ô gộp); nới cột số "####".
+- Tên biểu, ghi chú dài quá trang in: gộp ô sang phải và xuống dòng.
+- Chọn A4 dọc hoặc ngang theo độ rộng bảng (giữ khổ ngang nếu bạn đã chọn).
+- Vừa 1 trang theo chiều ngang, lặp dòng tiêu đề bảng ở các trang sau.
+- Kéo phần người ký về chung trang với cuối bảng.
+- Đánh số "Trang x/y" khi từ 2 trang; cảnh báo nếu chữ in ra quá nhỏ.
+Hàng, cột đang ẩn vẫn giữ ẩn. Sheet ẩn, trống, bị khóa, biểu đồ thì bỏ qua và ghi rõ
+trong báo cáo (sheet đang khóa: bỏ khóa trước rồi bấm lại).
+Muốn trả lại như cũ: Ctrl+Z ngay sau đó hoặc nút [Hoàn tác] (trả lại mọi sheet vừa
+làm; đóng Excel thì không hoàn tác được nữa).
+
+6. GÓP Ý, BÁO LỖI (có ở cả Word và Excel)
+--------------------------------------------------------------------------------
+- [Góp ý]: gõ nội dung, add-in sao chép kèm số phiên bản rồi mở Zalo T'Luan
+  (0903533468); dán (Ctrl+V) vào khung chat và gửi. Văn bản đang mở không bị gửi
+  kèm.
+
+7. GỠ CÀI ĐẶT
+--------------------------------------------------------------------------------
+Đóng Word, Excel rồi nhấp đúp GoCaiDat.bat.
+================================================================================

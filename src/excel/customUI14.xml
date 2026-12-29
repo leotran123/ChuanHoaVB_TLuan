@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="RibbonOnLoad">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabHome">
+        <group id="grpInA4_Home" label="IN ẤN A4" insertAfterMso="GroupClipboard">
+          <button id="btnChuanHoaIn_Home" label="Chuẩn hóa trang in" size="large" imageMso="PrintAreaMenu"
+                  screentip="Chuẩn hóa trang in A4"
+                  supertip="Chống che mất chữ (cả ô gộp), chọn A4 dọc hoặc ngang theo độ rộng bảng, vừa 1 trang ngang, lặp dòng tiêu đề, kéo phần chữ ký về chung trang, đánh số trang."
+                  onAction="RibbonChuanHoaIn" />
+          <button id="btnMoiSheet_Home" label="Mọi sheet" imageMso="PrintPreviewMultiplePagesMenu"
+                  screentip="Chuẩn hóa trang in cho mọi sheet"
+                  supertip="Chuẩn hóa trang in cho tất cả trang tính (sheet) đang hiện trong tệp, một lần bấm. Bỏ qua sheet ẩn, trống, bị khóa và ghi rõ trong báo cáo. Hoàn tác trả lại tất cả."
+                  onAction="RibbonChuanHoaMoiSheet" />
+          <button id="btnHoanTacIn_Home" label="Hoàn tác" imageMso="Undo"
+                  screentip="Hoàn tác lần chuẩn hóa gần nhất"
+                  supertip="Trả trang tính về như trước lần chuẩn hóa trang in gần nhất (hoặc bấm Ctrl+Z ngay sau khi chuẩn hóa)."
+                  onAction="RibbonHoanTacIn" />
+        </group>
+      </tab>
+      <tab id="tabChuanHoaIn" label="CHUẨN HÓA IN">
+        <group id="grpInA4" label="Bảng biểu và trang in">
+          <button id="btnChuanHoaIn" label="Chuẩn hóa trang in" size="large" imageMso="PrintAreaMenu"
+                  screentip="Chuẩn hóa trang in A4"
+                  supertip="Chuẩn hóa sheet đang mở: chống che mất chữ (cả ô gộp), chọn A4 dọc hoặc ngang theo độ rộng bảng, vừa 1 trang ngang, lặp dòng tiêu đề, kéo phần chữ ký về chung trang, đánh số trang."
+                  onAction="RibbonChuanHoaIn" />
+          <button id="btnMoiSheet" label="Chuẩn hóa mọi sheet" size="large" imageMso="PrintPreviewMultiplePagesMenu"
+                  screentip="Chuẩn hóa trang in cho mọi sheet"
+                  supertip="Làm như Chuẩn hóa trang in cho tất cả trang tính (sheet) đang hiện trong tệp, một lần bấm. Bỏ qua sheet ẩn, trống, bị khóa và ghi rõ trong báo cáo. Hoàn tác trả lại tất cả."
+                  onAction="RibbonChuanHoaMoiSheet" />
+          <button id="btnHoanTacIn" label="Hoàn tác" size="large" imageMso="Undo"
+                  screentip="Hoàn tác lần chuẩn hóa gần nhất"
+                  supertip="Trả (các) trang tính về như trước lần chuẩn hóa trang in gần nhất."
+                  onAction="RibbonHoanTacIn" />
+        </group>
+        <group id="grpInfoIn" label="Thông tin">
+          <box id="boxTacGiaIn" boxStyle="vertical">
+            <labelControl id="lblTacGiaIn1" label="T'Luan 0903533468" />
+            <labelControl id="lblTacGiaIn2" label="Phòng Kinh tế - UBND xã Ia Ly" />
+          </box>
+          <separator id="sepUngHoIn" />
+          <button id="btnGopYIn" label="Góp&#160;ý" size="large" image="icoGopY"
+                  screentip="Góp ý, báo lỗi"
+                  supertip="Gõ góp ý hoặc báo lỗi, gửi qua Zalo T'Luan 0903533468 (nội dung được sao chép sẵn, chỉ cần dán và gửi). Không gửi kèm bảng tính đang mở."
+                  onAction="RibbonGopY" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

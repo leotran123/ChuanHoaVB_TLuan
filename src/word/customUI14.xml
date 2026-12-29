@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="RibbonOnLoad">
+  <ribbon>
+    <tabs>
+      <!-- Nhóm thao tác nhanh trên tab Home (tắt được bằng ô "Hiện ở tab Home") -->
+      <tab idMso="TabHome">
+        <group id="grpTTVB_Home" label="THỂ THỨC VĂN BẢN" insertAfterMso="GroupClipboard" getVisible="RibbonHome_GetVisible">
+          <button id="btnChuanHoa_Home" label="Chuẩn hóa thể thức" size="large" imageMso="AcceptTask"
+                  screentip="Chuẩn hóa thể thức văn bản"
+                  supertip="Sửa khổ giấy, lề, phông chữ, tiêu đề / Quốc hiệu, số ký hiệu, ngày tháng, tên loại, trích yếu, Kính gửi, nội dung, chữ ký, Nơi nhận, số trang (từ trang 2, phụ lục đánh số riêng), gom chữ lẻ cuối đoạn theo khối và tùy chọn của đơn vị đang chọn; sau đó hiện báo cáo những điểm cần kiểm tra. Bấm Ctrl+Z để hoàn tác."
+                  onAction="RibbonChuanHoa" />
+          <button id="btnKiemTra_Home" label="Chỉ kiểm tra" size="large" imageMso="FileDocumentInspect"
+                  screentip="Chỉ kiểm tra, không sửa"
+                  supertip="Đọc văn bản và liệt kê chỗ chưa đúng thể thức (cỡ chữ, đậm nghiêng, lề, giãn dòng, số ký hiệu, ngày tháng, Nơi nhận...) kèm quy định, ở khung bên phải. Không sửa gì trong văn bản: dùng khi rà văn bản nơi khác gửi đến."
+                  onAction="RibbonKiemTra" />
+          <button id="btnMucLuc_Home" label="Tạo mục lục" size="large" imageMso="TableOfContentsGallery"
+                  screentip="Tạo / cập nhật mục lục"
+                  supertip="Đặt con trỏ vào chỗ muốn chèn rồi bấm: tự nhận diện đề mục (Phần, Chương, Mục, I., Điều 1., 1. in đậm, PHỤ LỤC) và lập mục lục có số trang. Đã có mục lục thì bấm lại để cập nhật."
+                  onAction="RibbonMucLuc" />
+          <button id="btnChinhTa_Home" label="Soát chính tả" size="large" imageMso="SpellingAndGrammar"
+                  screentip="Soát chính tả"
+                  supertip="Tìm từ nghi sai chính tả (nghành, sử lý, tập chung, của của...) và liệt kê ở khung bên phải. Bấm vào từng dòng để xem trong văn bản; Sửa / Sửa tất cả theo gợi ý hoặc Bỏ qua. Không tự sửa khi chưa bấm."
+                  onAction="RibbonChinhTa" />
+          <dynamicMenu id="dmMauDang_Home" tag="DANG" size="large" imageMso="FileNew"
+                       getLabel="RibbonMau_GetLabel" getVisible="RibbonMau_GetVisible" getContent="RibbonMau_GetContent"
+                       invalidateContentOnDrop="true"
+                       screentip="Tạo văn bản mẫu khối Đảng"
+                       supertip="Tạo văn bản mới đúng thể thức khối Đảng; thông tin lấy từ đơn vị ban hành đang chọn. Chỗ cần điền được tô vàng trong dấu [ ... ]." />
+          <dynamicMenu id="dmMauNN_Home" tag="NHA_NUOC" size="large" imageMso="FileNew"
+                       getLabel="RibbonMau_GetLabel" getVisible="RibbonMau_GetVisible" getContent="RibbonMau_GetContent"
+                       invalidateContentOnDrop="true"
+                       screentip="Tạo văn bản mẫu khối Nhà nước"
+                       supertip="Tạo văn bản mới theo Nghị định 30/2020/NĐ-CP cho Chính quyền, Công an, Quân đội; thông tin lấy từ đơn vị ban hành đang chọn." />
+          <dynamicMenu id="dmMauMT_Home" tag="MTTQ" size="large" imageMso="FileNew"
+                       getLabel="RibbonMau_GetLabel" getVisible="RibbonMau_GetVisible" getContent="RibbonMau_GetContent"
+                       invalidateContentOnDrop="true"
+                       screentip="Tạo văn bản mẫu khối MTTQ"
+                       supertip="Tạo văn bản mới cho Mặt trận Tổ quốc và các tổ chức chính trị - xã hội; thông tin lấy từ đơn vị ban hành đang chọn." />
+          <dropDown id="ddKhoi_Home" label="Khối" sizeString="MTTQ và tổ chức CT-XH"
+                    screentip="Khối thể thức"
+                    supertip="Tự động nhận diện (khuyên dùng): có ĐẢNG CỘNG SẢN VIỆT NAM là khối Đảng; có Quốc hiệu thì xét tên cơ quan để chọn Chính quyền, Công an, Quân đội hoặc MTTQ. Văn bản của cấp ủy trong Công an, Quân đội thuộc khối Đảng."
+                    getSelectedItemIndex="RibbonKhoi_GetIndex" onAction="RibbonKhoi_OnAction">
+            <item id="kH0" label="Tự động nhận diện" />
+            <item id="kH1" label="Đảng" />
+            <item id="kH2" label="Chính quyền" />
+            <item id="kH3" label="Công an" />
+            <item id="kH4" label="Quân đội" />
+            <item id="kH5" label="MTTQ và tổ chức CT-XH" />
+          </dropDown>
+          <dropDown id="ddUnit_Home" label="Đơn vị" sizeString="MTTQ và tổ chức CT-XH"
+                    screentip="Đơn vị ban hành"
+                    supertip="Chọn cơ quan đứng tên văn bản (VD: UBND xã Ia Ly, Phòng Kinh tế, Văn phòng HĐND - UBND, Phòng VH-XH). Mỗi đơn vị có thông tin và tùy chọn thể thức riêng; thêm, sửa ở tab THỂ THỨC VĂN BẢN."
+                    getItemCount="RibbonDV_GetCount" getItemLabel="RibbonDV_GetLabel" getItemID="RibbonDV_GetID"
+                    getSelectedItemIndex="RibbonDV_GetIndex" onAction="RibbonDV_OnAction" />
+          <button id="btnDonVi_Home" label="Cài đặt" imageMso="AddressBook"
+                  screentip="Cài đặt" supertip="Thêm, sửa đơn vị ban hành và tùy chọn thể thức."
+                  onAction="RibbonCaiDat" />
+        </group>
+      </tab>
+
+      <!-- Tab riêng -->
+      <tab id="tabTheThucVB" label="THỂ THỨC VĂN BẢN">
+        <group id="grpTTVB_ChuanHoa" label="Chuẩn hóa">
+          <button id="btnChuanHoa" label="Chuẩn hóa thể thức" size="large" imageMso="AcceptTask"
+                  screentip="Chuẩn hóa thể thức văn bản"
+                  supertip="Sửa khổ giấy, lề, phông chữ, các thành phần thể thức, số trang theo khối và tùy chọn của đơn vị đang chọn, rồi hiện báo cáo. Bấm Ctrl+Z để hoàn tác."
+                  onAction="RibbonChuanHoa" />
+          <button id="btnKiemTra" label="Chỉ kiểm tra" size="large" imageMso="FileDocumentInspect"
+                  screentip="Chỉ kiểm tra, không sửa"
+                  supertip="Liệt kê chỗ chưa đúng thể thức kèm quy định, ở khung bên phải; bấm vào từng dòng để xem trong văn bản. Không sửa gì trong văn bản: dùng khi rà văn bản nơi khác gửi đến."
+                  onAction="RibbonKiemTra" />
+          <button id="btnMucLuc" label="Tạo mục lục" size="large" imageMso="TableOfContentsGallery"
+                  screentip="Tạo / cập nhật mục lục"
+                  supertip="Đặt con trỏ vào chỗ muốn chèn rồi bấm: tự nhận diện đề mục và lập mục lục có số trang. Đã có mục lục thì bấm lại để cập nhật."
+                  onAction="RibbonMucLuc" />
+          <button id="btnChinhTa" label="Soát chính tả" size="large" imageMso="SpellingAndGrammar"
+                  screentip="Soát chính tả"
+                  supertip="Tìm từ nghi sai chính tả và liệt kê ở khung bên phải; bấm vào từng dòng để xem, Sửa / Sửa tất cả theo gợi ý hoặc Bỏ qua."
+                  onAction="RibbonChinhTa" />
+        </group>
+        <group id="grpTTVB_Mau" label="Mẫu văn bản">
+          <dynamicMenu id="dmMauDang" tag="DANG" size="large" imageMso="FileNew"
+                       getLabel="RibbonMau_GetLabel" getVisible="RibbonMau_GetVisible" getContent="RibbonMau_GetContent"
+                       invalidateContentOnDrop="true" />
+          <dynamicMenu id="dmMauNN" tag="NHA_NUOC" size="large" imageMso="FileNew"
+                       getLabel="RibbonMau_GetLabel" getVisible="RibbonMau_GetVisible" getContent="RibbonMau_GetContent"
+                       invalidateContentOnDrop="true" />
+          <dynamicMenu id="dmMauMT" tag="MTTQ" size="large" imageMso="FileNew"
+                       getLabel="RibbonMau_GetLabel" getVisible="RibbonMau_GetVisible" getContent="RibbonMau_GetContent"
+                       invalidateContentOnDrop="true" />
+        </group>
+        <group id="grpTTVB_DonVi" getLabel="RibbonUnitGroup_GetLabel">
+          <dropDown id="ddKhoi" label="Khối" sizeString="MTTQ và tổ chức CT-XH"
+                    screentip="Khối thể thức"
+                    supertip="Tự động nhận diện (khuyên dùng) hoặc chọn cố định một khối. Mỗi khối có danh sách đơn vị ban hành riêng."
+                    getSelectedItemIndex="RibbonKhoi_GetIndex" onAction="RibbonKhoi_OnAction">
+            <item id="k0" label="Tự động nhận diện" />
+            <item id="k1" label="Đảng" />
+            <item id="k2" label="Chính quyền" />
+            <item id="k3" label="Công an" />
+            <item id="k4" label="Quân đội" />
+            <item id="k5" label="MTTQ và tổ chức CT-XH" />
+          </dropDown>
+          <dropDown id="ddUnit" label="Đơn vị" sizeString="MTTQ và tổ chức CT-XH"
+                    screentip="Đơn vị ban hành đang dùng"
+                    supertip="Cơ quan đứng tên khi tạo mẫu và Chuẩn hóa. Thêm, sửa, xóa đơn vị và tùy chọn thể thức ở nút Cài đặt."
+                    getItemCount="RibbonDV_GetCount" getItemLabel="RibbonDV_GetLabel" getItemID="RibbonDV_GetID"
+                    getSelectedItemIndex="RibbonDV_GetIndex" onAction="RibbonDV_OnAction" />
+          <separator id="sepCaiDat" />
+          <!-- &#160; (dấu cách không ngắt): "Cài đặt" nằm trên một dòng, nút rộng ra -->
+          <button id="btnCaiDat" label="&#160;&#160;Cài&#160;đặt&#160;&#160;" size="large" imageMso="AddressBook"
+                  screentip="Cài đặt"
+                  supertip="Đơn vị ban hành (thêm, sửa có xem trước trang A4, xóa), tùy chọn thể thức (cỡ chữ, lề, giãn dòng), hiện ở tab Home, xuất / nhập cấu hình sang máy khác."
+                  onAction="RibbonCaiDat" />
+        </group>
+        <group id="grpTTVB_ThongTin" label="Thông tin">
+          <box id="boxTacGia" boxStyle="vertical">
+            <labelControl id="lblTacGia1" label="T'Luan 0903533468" />
+            <labelControl id="lblTacGia2" label="Phòng Kinh tế - UBND xã Ia Ly" />
+            <labelControl id="lblPhienBan" getLabel="RibbonVersion_GetLabel" />
+          </box>
+          <separator id="sepUngHo" />
+          <button id="btnGopY" label="Góp&#160;ý" size="large" image="icoGopY"
+                  screentip="Góp ý, báo lỗi"
+                  supertip="Gõ góp ý hoặc báo lỗi, gửi qua Zalo T'Luan 0903533468 (nội dung được sao chép sẵn, chỉ cần dán và gửi). Không gửi kèm văn bản đang mở."
+                  onAction="RibbonGopY" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
