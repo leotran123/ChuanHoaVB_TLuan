@@ -10,8 +10,8 @@ using Microsoft.Win32;
 [assembly: AssemblyDescription("Bo cai dat Add-in The thuc van ban (Word & Excel) - UBND xa Ia Ly")]
 [assembly: AssemblyCompany("Phong Kinh te - UBND xa Ia Ly")]
 [assembly: AssemblyProduct("Add-in The thuc van ban - T'Luan 0903533468")]
-[assembly: AssemblyVersion("2.6.0.0")]
-[assembly: AssemblyFileVersion("2.6.0.0")]
+[assembly: AssemblyVersion("2.6.1.0")]
+[assembly: AssemblyFileVersion("2.6.1.0")]
 
 namespace ChuanHoaVBInstaller
 {
@@ -44,7 +44,7 @@ namespace ChuanHoaVBInstaller
 
         public InstallerForm()
         {
-            Text = "Cài đặt Add-in Thể thức Văn bản (v2.6.0)";
+            Text = "Cài đặt Add-in Thể thức Văn bản (v2.6.1)";
             Size = new Size(520, 360);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -71,7 +71,7 @@ namespace ChuanHoaVBInstaller
 
             Label lblSub = new Label
             {
-                Text = "Chuẩn NĐ 30/2020/NĐ-CP & HD 05-HD/VPTW  •  Phiên bản 2.6.0\nT'Luan 0903533468 — Phòng Kinh tế, UBND xã Ia Ly, tỉnh Gia Lai",
+                Text = "Chuẩn NĐ 30/2020/NĐ-CP & HD 05-HD/VPTW  •  Phiên bản 2.6.1\nT'Luan 0903533468 — Phòng Kinh tế, UBND xã Ia Ly, tỉnh Gia Lai",
                 ForeColor = Color.FromArgb(224, 238, 255),
                 Font = new Font("Segoe UI", 8.8f),
                 Location = new Point(21, 40),
