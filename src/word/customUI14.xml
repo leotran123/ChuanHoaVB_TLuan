@@ -4,7 +4,7 @@
     <tabs>
       <!-- Nhóm thao tác nhanh trên tab Home (tắt được bằng ô "Hiện ở tab Home") -->
       <tab idMso="TabHome">
-        <group id="grpTTVB_Home" label="THỂ THỨC VĂN BẢN" insertAfterMso="GroupClipboard" getVisible="RibbonHome_GetVisible">
+        <group id="grpTTVB_Home" label="T'Luan" insertAfterMso="GroupClipboard" getVisible="RibbonHome_GetVisible">
           <button id="btnChuanHoa_Home" label="Chuẩn hóa thể thức" size="large" imageMso="AcceptTask"
                   screentip="Chuẩn hóa thể thức văn bản"
                   supertip="Sửa khổ giấy, lề, phông chữ, tiêu đề / Quốc hiệu, số ký hiệu, ngày tháng, tên loại, trích yếu, Kính gửi, nội dung, chữ ký, Nơi nhận, số trang (từ trang 2, phụ lục đánh số riêng), gom chữ lẻ cuối đoạn theo khối và tùy chọn của đơn vị đang chọn; sau đó hiện báo cáo những điểm cần kiểm tra. Bấm Ctrl+Z để hoàn tác."
@@ -61,7 +61,7 @@
       </tab>
 
       <!-- Tab riêng -->
-      <tab id="tabTheThucVB" label="THỂ THỨC VĂN BẢN">
+      <tab id="tabTheThucVB" label="T'Luan">
         <group id="grpTTVB_ChuanHoa" label="Chuẩn hóa">
           <button id="btnChuanHoa" label="Chuẩn hóa thể thức" size="large" imageMso="AcceptTask"
                   screentip="Chuẩn hóa thể thức văn bản"
